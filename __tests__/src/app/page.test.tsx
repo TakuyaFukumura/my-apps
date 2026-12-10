@@ -52,6 +52,13 @@ const textSpeakerApp = {
     siteUrl: 'https://text-speaker-next-js-app.vercel.app/',
 } as const;
 
+const financialLiteracyApp = {
+    id: 'financial-literacy',
+    name: '金融リテラシー学習サイト',
+    githubUrl: 'https://github.com/TakuyaFukumura/financial-literacy',
+    siteUrl: 'https://financial-literacy-kappa.vercel.app/',
+} as const;
+
 // next/link のモック
 jest.mock('next/link', () => {
     const MockLink = ({children, href, ...rest}: { children: React.ReactNode; href: string; [key: string]: unknown }) => (
@@ -164,6 +171,25 @@ describe('Home', () => {
                 name: `${textSpeakerApp.name} の詳細を見る`,
             });
             expect(detailLink).toHaveAttribute('href', `/apps/${textSpeakerApp.id}`);
+        });
+
+        it('金融リテラシー学習サイトが一覧に追加されている', () => {
+            expect(screen.getByText(financialLiteracyApp.name)).toBeInTheDocument();
+
+            const siteLink = screen.getByRole('link', {
+                name: `${financialLiteracyApp.name} のサイトを見る（新しいタブで開く）`,
+            });
+            expect(siteLink).toHaveAttribute('href', financialLiteracyApp.siteUrl);
+
+            const githubLink = screen.getByRole('link', {
+                name: `${financialLiteracyApp.name} のGitHubを見る（新しいタブで開く）`,
+            });
+            expect(githubLink).toHaveAttribute('href', financialLiteracyApp.githubUrl);
+
+            const detailLink = screen.getByRole('link', {
+                name: `${financialLiteracyApp.name} の詳細を見る`,
+            });
+            expect(detailLink).toHaveAttribute('href', `/apps/${financialLiteracyApp.id}`);
         });
 
         it('各アプリの簡易説明が表示される', () => {
