@@ -170,4 +170,14 @@ export const apps: App[] = [
         githubUrl: 'https://github.com/TakuyaFukumura/amply-next-js-app',
         siteUrl: 'https://amply-next-js-app.vercel.app/',
     },
+    {
+        id: 'financial-literacy',
+        name: '金融リテラシー学習サイト',
+        shortDescription: '資産形成ロードマップに沿って、投資目的や家計の準備、投資の基礎、NISAについて学べます。',
+        description:
+            '投資目的と目標を整理し、家計の準備、投資の基礎、NISAについて段階的に学べる金融リテラシー学習サイトです。' +
+            '金融知識の学習を目的としており、投資を始めることや特定の商品を買うことを勧めるものではありません。',
+        githubUrl: 'https://github.com/TakuyaFukumura/financial-literacy',
+        siteUrl: 'https://financial-literacy-kappa.vercel.app/',
+    },
 ];

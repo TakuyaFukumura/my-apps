@@ -7,6 +7,12 @@
 
 ## [Unreleased]
 
+### 追加
+
+- 金融リテラシー学習サイトをアプリ一覧に追加
+    - GitHub: https://github.com/TakuyaFukumura/financial-literacy
+    - サイト: https://financial-literacy-kappa.vercel.app/
+
 ## [0.16.0] - 2026-11-26
 
 ### 追加
